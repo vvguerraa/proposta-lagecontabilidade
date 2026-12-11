@@ -140,6 +140,115 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
 .rodape-cnpj{font-size:12px;color:var(--text);letter-spacing:.5px}
 @media(max-width:520px){.rodape .wrap{flex-direction:column;justify-content:center;text-align:center}}
 
+/* CRONOGRAMA */
+.crono{background:var(--card);border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:clamp(22px,3vw,32px)}
+.crono-semanas{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:10px}
+.crono-semanas span{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--text);padding-left:10px;border-left:1px solid var(--border2)}
+@media(max-width:520px){.crono-semanas span{letter-spacing:.5px;font-size:9px;padding-left:6px}}
+.crono-linha{margin-top:16px}
+.crono-rotulo{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:700;margin-bottom:7px}
+.crono-rotulo small{font-size:11.5px;font-weight:500;color:var(--text);white-space:nowrap}
+.crono-trilho{display:grid;grid-template-columns:repeat(8,1fr);height:14px;border-radius:7px;background:repeating-linear-gradient(90deg,rgba(255,255,255,0.04) 0 calc(25% - 1px),rgba(255,255,255,0.10) calc(25% - 1px) 25%)}
+.crono-barra{border-radius:7px}
+.crono-barra.b1{grid-column:1/3;background:var(--blue2)}
+.crono-barra.b2{grid-column:3/6;background:var(--green)}
+.crono-barra.b3{grid-column:6/9;background:#F2B34A}
+.crono-fases{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,18px);margin-top:clamp(14px,2vw,18px)}
+@media(max-width:800px){.crono-fases{grid-template-columns:1fr}}
+.crono-fase{background:var(--dark3);border:1px solid var(--border);border-radius:12px;padding:clamp(18px,2.4vw,24px);border-top:2px solid var(--blue2)}
+.crono-fase.f2{border-top-color:var(--green)}.crono-fase.f3{border-top-color:#F2B34A}
+.crono-fase .quando{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--text);margin-bottom:8px;display:block}
+.crono-fase h4{font-weight:800;font-size:16px;letter-spacing:-.02em;margin-bottom:6px}
+.crono-fase p{font-size:12.5px;color:var(--text);line-height:1.7}
+.crono-prazo{display:flex;align-items:center;gap:clamp(16px,3vw,28px);flex-wrap:wrap;margin-top:clamp(14px,2vw,18px);padding:clamp(18px,2.4vw,24px) clamp(20px,3vw,28px);border-radius:12px;background:rgba(27,92,255,0.10);border:1px solid rgba(27,92,255,0.35)}
+.crono-prazo strong{font-weight:800;font-size:clamp(28px,4vw,36px);letter-spacing:-.03em;line-height:1;color:#fff;white-space:nowrap}
+.crono-prazo span{font-size:13px;color:rgba(238,242,255,0.8);line-height:1.6;max-width:520px}
+
+/* PRÉVIA DA TELA DO MÓDULO */
+.tl-tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:16px;padding-bottom:4px;scrollbar-width:none}
+.tl-tabs::-webkit-scrollbar{display:none}
+.tl-tab{flex-shrink:0;display:inline-flex;align-items:center;gap:8px;padding:8px 16px 8px 8px;border-radius:100px;border:1px solid var(--border2);background:rgba(255,255,255,0.03);color:var(--text);font:600 12.5px 'Plus Jakarta Sans',sans-serif;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+.tl-tab:hover{color:var(--white);border-color:rgba(27,92,255,0.4)}
+.tl-tab i{font-style:normal;width:22px;height:22px;border-radius:50%;background:rgba(255,255,255,0.07);display:flex;align-items:center;justify-content:center;font-size:10.5px}
+.tl-tab.on{color:#fff;border-color:rgba(27,92,255,0.6);background:rgba(27,92,255,0.14)}
+.tl-tab.on i{background:var(--blue);color:#fff}
+.tl-moldura{border-radius:14px;border:1px solid rgba(255,255,255,0.12);background:#0B1220;padding:10px;box-shadow:0 30px 80px -30px rgba(0,0,0,0.7)}
+.tl-barra{display:flex;align-items:center;gap:6px;padding:2px 6px 10px}
+.tl-barra b{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,0.14)}
+.tl-barra span{margin-left:10px;font-size:11px;color:var(--text);background:rgba(255,255,255,0.05);padding:3px 12px;border-radius:6px}
+.tl-palco{position:relative;width:100%;aspect-ratio:1000/600;overflow:hidden;border-radius:9px}
+.tl-canvas{position:absolute;top:0;left:0;width:1000px;height:600px;transform-origin:0 0;display:flex;background:#F4F5F7;color:#1C1F24;font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;line-height:1.45}
+.tl-legenda{margin-top:14px;font-size:13px;color:var(--text);line-height:1.7;min-height:44px}
+.tl-legenda b{color:var(--white);font-weight:700;margin-right:6px}
+.tl-nota{font-size:11.5px;color:var(--text);opacity:.8;margin-top:4px;margin-bottom:clamp(28px,4vw,44px)}
+/* app */
+.ap-side{width:188px;background:#EBEDF1;border-right:1px solid #DCDFE5;padding:18px 12px;display:flex;flex-direction:column;gap:2px}
+.ap-marca{font-weight:800;font-size:15px;letter-spacing:.06em;padding:0 8px 16px}
+.ap-marca small{display:block;font-size:8.5px;font-weight:600;letter-spacing:.3em;color:#5B6270}
+.ap-link{display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:7px;color:#4A515E;font-weight:600}
+.ap-link svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.ap-link.on{background:#fff;color:#1C1F24;box-shadow:inset 3px 0 0 #1B5CFF}
+.ap-novo{margin-left:auto;font-size:9px;font-weight:700;color:#1B5CFF;background:#E6EEFF;padding:1px 7px;border-radius:100px}
+.ap-side .ap-link.fim{margin-top:auto}
+.ap-main{flex:1;padding:20px 24px;overflow:hidden;display:flex;flex-direction:column}
+.ap-topo{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
+.ap-titulo{font-size:19px;font-weight:800;letter-spacing:-.02em}
+.ap-sub{font-size:11px;color:#6B7280}
+.ap-abas{display:flex;gap:4px;border-bottom:1px solid #DCDFE5;margin-bottom:14px}
+.ap-aba{padding:8px 12px;font-weight:600;color:#6B7280;border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer}
+.ap-aba.on{color:#1C1F24;border-bottom-color:#1B5CFF}
+.ap-tela{display:none;flex:1;min-height:0}
+.ap-tela.on{display:block}
+.ap-card{background:#fff;border:1px solid #DCDFE5;border-radius:10px;padding:14px 16px}
+.ap-card h5{font-size:12.5px;font-weight:800;margin-bottom:10px;display:flex;align-items:center;justify-content:space-between}
+.ap-barra-acoes{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+.ap-input{border:1px solid #D3D7DE;background:#fff;border-radius:7px;padding:7px 10px;color:#1C1F24;display:flex;align-items:center;gap:7px;min-height:31px}
+.ap-input.busca{flex:1;color:#8A919E}
+.ap-input svg{width:13px;height:13px;stroke:#8A919E;fill:none;stroke-width:2;stroke-linecap:round}
+.ap-btn{border-radius:7px;padding:7px 13px;font-weight:700;font-size:11.5px;border:1px solid #D3D7DE;background:#fff;color:#1C1F24;white-space:nowrap;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ap-btn.pri{background:#1B5CFF;border-color:#1B5CFF;color:#fff}
+.ap-btn.pri:hover{background:#0F49E0}
+.ap-btn svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ap-resumo{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.ap-pilha{flex:1;height:8px;border-radius:4px;display:flex;overflow:hidden;background:#E5E7EB}
+.ap-pilha i{display:block}
+.ap-leg{display:flex;gap:14px;font-size:11px;color:#4A515E;white-space:nowrap}
+.ap-leg b{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;vertical-align:0}
+.ap-tab{width:100%;border-collapse:collapse;background:#fff;border:1px solid #DCDFE5;border-radius:10px;overflow:hidden}
+.ap-tab th{font-size:10px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6B7280;text-align:left;padding:8px 12px;background:#F8F9FB;border-bottom:1px solid #E5E7EB}
+.ap-tab td{padding:8px 12px;border-bottom:1px solid #EEF0F3;vertical-align:middle}
+.ap-tab tr:last-child td{border-bottom:0}
+.ap-tab td small{display:block;font-size:10.5px;color:#6B7280}
+.ap-tab .num{text-align:right;font-variant-numeric:tabular-nums}
+.ap-chip{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;font-weight:700;padding:2px 9px;border-radius:100px;white-space:nowrap}
+.ap-chip::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+.ap-chip.ok{color:#0F7A55;background:#E2F4EC}.ap-chip.pend{color:#9A6200;background:#FFF2D4}.ap-chip.aviso{color:#B83A26;background:#FCE7E3}
+.ap-link-tab{color:#1B5CFF;font-weight:700}
+.ap-duas{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ap-campo{margin-bottom:10px}
+.ap-campo label{display:block;font-size:10.5px;font-weight:700;color:#4A515E;margin-bottom:4px}
+.ap-campo .ap-input{justify-content:space-between}
+.ap-mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11.5px;letter-spacing:.02em}
+.ap-ok{display:flex;align-items:center;gap:7px;color:#0F7A55;font-weight:700;font-size:11px;background:#E2F4EC;border-radius:7px;padding:7px 10px;margin-top:4px}
+.ap-ok svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.ap-up{border:1px dashed #C4CAD4;border-radius:8px;padding:10px 12px;display:flex;align-items:center;gap:10px;background:#FAFBFC;margin-bottom:10px}
+.ap-up svg{width:18px;height:18px;stroke:#1B5CFF;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.ap-up small{display:block;color:#6B7280;font-size:10.5px}
+.ap-dp{width:100%;border-collapse:collapse}
+.ap-dp td{padding:6px 0;border-bottom:1px solid #EEF0F3}
+.ap-dp tr:last-child td{border-bottom:0}
+.ap-dp td:last-child{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.ap-dp td small{color:#6B7280;font-size:10px;display:block}
+.ap-radio{display:flex;align-items:flex-start;gap:9px;border:1px solid #D3D7DE;border-radius:8px;padding:9px 11px;margin-bottom:8px}
+.ap-radio.on{border-color:#1B5CFF;background:#F3F7FF}
+.ap-radio i{width:14px;height:14px;border-radius:50%;border:2px solid #B5BCC8;flex-shrink:0;margin-top:1px}
+.ap-radio.on i{border:4px solid #1B5CFF}
+.ap-radio small{display:block;color:#6B7280;font-size:10.5px}
+.ap-pronto{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:8px;background:#F3F7FF;border:1px solid #D6E2FF;margin-bottom:12px}
+.ap-pronto svg{width:20px;height:20px;stroke:#1B5CFF;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.ap-pronto small{display:block;color:#6B7280;font-size:10.5px}
+.ap-total td{font-weight:800;border-top:1px solid #DCDFE5}
+
 /* REVEAL */
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
 .reveal.visible{opacity:1;transform:none}
@@ -227,6 +336,121 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
     <div class="eyebrow reveal">O que está incluso</div>
     <h2 class="secao-titulo reveal rd1">Um módulo novo <em class="verde">no sistema da Lage.</em></h2>
     <p class="secao-intro reveal rd2">Tudo dentro do sistema que a equipe já usa, pensado para centenas de empresas no Omie.</p>
+    <div class="tl-tabs reveal" id="tl-tabs">
+      <button class="tl-tab on" type="button"><i>1</i>Empresas do mês</button>
+      <button class="tl-tab" type="button"><i>2</i>Credenciais do Omie</button>
+      <button class="tl-tab" type="button"><i>3</i>Gerar arquivo</button>
+    </div>
+    <div class="tl-moldura reveal rd1">
+      <div class="tl-barra"><b></b><b></b><b></b><span>Sistema Lage · Arquivos do Domínio</span></div>
+      <div class="tl-palco" id="tl-palco">
+        <div class="tl-canvas" id="tl-canvas">
+          <aside class="ap-side">
+            <div class="ap-marca">LAGE<small>CONTABILIDADE</small></div>
+            <div class="ap-link"><svg viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10z"/></svg>Início</div>
+            <div class="ap-link"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>Clientes</div>
+            <div class="ap-link on"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>Arquivos do Domínio<span class="ap-novo">Novo</span></div>
+            <div class="ap-link fim"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Configurações</div>
+          </aside>
+          <div class="ap-main">
+            <div class="ap-topo">
+              <div><div class="ap-titulo">Arquivos do Domínio</div><div class="ap-sub">Lançamentos contábeis gerados a partir do Omie</div></div>
+            </div>
+            <div class="ap-abas" id="tl-abas">
+              <div class="ap-aba on">Empresas do mês</div>
+              <div class="ap-aba">Credenciais do Omie</div>
+              <div class="ap-aba">Gerar arquivo</div>
+            </div>
+
+            <!-- 1. EMPRESAS DO MÊS -->
+            <div class="ap-tela on">
+              <div class="ap-barra-acoes">
+                <div class="ap-input busca"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>Buscar empresa ou CNPJ</div>
+                <div class="ap-input">Competência: <b>11/2026</b></div>
+                <span class="ap-btn pri"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>Gerar pendentes</span>
+              </div>
+              <div class="ap-resumo">
+                <div class="ap-pilha"><i style="width:94.4%;background:#16A36F"></i><i style="width:4.4%;background:#E5A100"></i><i style="width:1.2%;background:#D6503A"></i></div>
+                <div class="ap-leg"><span><b style="background:#16A36F"></b>389 gerados</span><span><b style="background:#E5A100"></b>18 pendentes</span><span><b style="background:#D6503A"></b>5 com aviso</span><span>de 412 empresas</span></div>
+              </div>
+              <table class="ap-tab">
+                <thead><tr><th>Empresa</th><th class="num">Lançamentos</th><th>Situação</th><th>Gerado em</th><th></th></tr></thead>
+                <tbody>
+                  <tr><td><b>Clínica Exemplo Ltda</b><small>12.345.678/0001-90</small></td><td class="num">207</td><td><span class="ap-chip ok">Gerado</span></td><td>05/12/2026</td><td><span class="ap-link-tab">Baixar</span></td></tr>
+                  <tr><td><b>Padaria Modelo ME</b><small>23.456.789/0001-01</small></td><td class="num">94</td><td><span class="ap-chip ok">Gerado</span></td><td>05/12/2026</td><td><span class="ap-link-tab">Baixar</span></td></tr>
+                  <tr><td><b>Transportadora Fictícia S.A.</b><small>34.567.890/0001-12</small></td><td class="num">512</td><td><span class="ap-chip aviso">2 contas sem de-para</span></td><td>05/12/2026</td><td><span class="ap-link-tab">Revisar</span></td></tr>
+                  <tr><td><b>Comércio Teste Ltda</b><small>45.678.901/0001-23</small></td><td class="num">–</td><td><span class="ap-chip pend">Aguardando mês fechado</span></td><td>–</td><td><span class="ap-link-tab">Gerar</span></td></tr>
+                  <tr><td><b>Consultoria Demonstração Ltda</b><small>56.789.012/0001-34</small></td><td class="num">61</td><td><span class="ap-chip ok">Gerado</span></td><td>05/12/2026</td><td><span class="ap-link-tab">Baixar</span></td></tr>
+                  <tr><td><b>Oficina Amostra Ltda</b><small>67.890.123/0001-45</small></td><td class="num">138</td><td><span class="ap-chip ok">Gerado</span></td><td>05/12/2026</td><td><span class="ap-link-tab">Baixar</span></td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- 2. CREDENCIAIS DO OMIE -->
+            <div class="ap-tela">
+              <div class="ap-duas">
+                <div class="ap-card">
+                  <h5>Conexão com o Omie</h5>
+                  <div class="ap-campo"><label>Empresa</label><div class="ap-input">Clínica Exemplo Ltda</div></div>
+                  <div class="ap-campo"><label>CNPJ</label><div class="ap-input ap-mono">12.345.678/0001-90</div></div>
+                  <div class="ap-campo"><label>App Key</label><div class="ap-input ap-mono">4521 •••• •••• 9087</div></div>
+                  <div class="ap-campo"><label>App Secret</label><div class="ap-input ap-mono">•••••••••••••••••••••• <svg viewBox="0 0 24 24"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg></div></div>
+                  <div style="display:flex;gap:8px;margin-top:4px"><span class="ap-btn">Testar conexão</span><span class="ap-btn pri">Salvar</span></div>
+                  <div class="ap-ok"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>Conexão confirmada em 11/12/2026, 09:42. A chave fica guardada em cofre.</div>
+                </div>
+                <div class="ap-card">
+                  <h5>Domínio</h5>
+                  <div class="ap-duas" style="gap:10px">
+                    <div class="ap-campo"><label>Código da empresa no Domínio</label><div class="ap-input ap-mono">118</div></div>
+                    <div class="ap-campo"><label>Usuário do lote</label><div class="ap-input">LAGE</div></div>
+                  </div>
+                  <div class="ap-campo"><label>Contas do Domínio (de-para)</label></div>
+                  <div class="ap-up"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg><div><b>omie_202610_exemplo.txt</b><small>198 lançamentos lidos · 41 contas aprendidas</small></div></div>
+                  <table class="ap-dp">
+                    <tr><td>Material de consumo<small>Categoria do Omie</small></td><td>359</td></tr>
+                    <tr><td>Banco Exemplo c/c 1234-5<small>Conta corrente do Omie</small></td><td>11621</td></tr>
+                    <tr><td>Fornecedores<small>Conta fixa</small></td><td>2000</td></tr>
+                  </table>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3. GERAR ARQUIVO -->
+            <div class="ap-tela">
+              <div class="ap-duas">
+                <div class="ap-card">
+                  <h5>Gerar arquivo</h5>
+                  <div class="ap-duas" style="gap:10px">
+                    <div class="ap-campo"><label>Empresa</label><div class="ap-input">Clínica Exemplo Ltda</div></div>
+                    <div class="ap-campo"><label>Competência</label><div class="ap-input">11/2026</div></div>
+                  </div>
+                  <div class="ap-campo"><label>Quando gerar</label></div>
+                  <div class="ap-radio on"><i></i><div><b>Automático, todo dia 5</b><small>O módulo gera o mês anterior de todas as empresas.</small></div></div>
+                  <div class="ap-radio"><i></i><div><b>Quando marcar "mês fechado"</b><small>O analista fecha o mês e o arquivo é gerado na hora.</small></div></div>
+                  <span class="ap-btn pri" style="margin-top:4px"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>Gerar agora</span>
+                </div>
+                <div class="ap-card">
+                  <h5>Arquivo de 11/2026 <span class="ap-chip ok">Pronto</span></h5>
+                  <div class="ap-pronto"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><div><b class="ap-mono" style="font-size:11px">Dominio_Layout_19_12345678000190_202611.txt</b><small>Lançamentos Contábeis em Lote · todas as contas com de-para</small></div></div>
+                  <table class="ap-dp">
+                    <tr><td>Provisões</td><td>68</td></tr>
+                    <tr><td>Impostos retidos</td><td>36</td></tr>
+                    <tr><td>Pagamentos</td><td>55</td></tr>
+                    <tr><td>Recebimentos e descontos</td><td>11</td></tr>
+                    <tr><td>Tarifas, juros e transferências</td><td>37</td></tr>
+                    <tr class="ap-total"><td>Total de lançamentos</td><td>207</td></tr>
+                  </table>
+                  <span class="ap-btn pri" style="margin-top:12px"><svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>Baixar arquivo</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="tl-legenda" id="tl-legenda"></p>
+    <p class="tl-nota">Tela ilustrativa, com dados fictícios. O visual final segue o padrão do sistema da Lage.</p>
+
     <div class="pdv-grid">
       <div class="pdv-card reveal">
         <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
@@ -296,12 +520,55 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
       </div>
     </div>
     <div class="limites">
-      <div class="limites-titulo reveal">Limites conferidos na API do Omie</div>
-      <div class="fora">
+      <div class="limites-titulo reveal">Limite conferido na API do Omie</div>
+      <div class="fora" style="grid-template-columns:1fr;max-width:620px">
         <div class="fora-item reveal"><div class="fora-dot ambar"></div><div><b>O arquivo do Domínio não sai pela API</b><span>O Omie só informa que o arquivo está pronto, sem link nem conteúdo.</span></div></div>
-        <div class="fora-item reveal rd1"><div class="fora-dot ambar"></div><div><b>Não há sinal confiável de mês fechado</b><span>Por isso o gatilho é uma data fixa ou o botão "mês fechado".</span></div></div>
-        <div class="fora-item reveal"><div class="fora-dot ambar"></div><div><b>As contas do Domínio não existem no Omie</b><span>Cada empresa precisa do de-para, aprendido com um arquivo antigo.</span></div></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- CRONOGRAMA -->
+<section class="secao" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow reveal">Cronograma</div>
+    <h2 class="secao-titulo reveal rd1">Quatro semanas de trabalho, <em class="verde">45 dias de prazo.</em></h2>
+    <p class="secao-intro reveal rd2">O prazo de entrega é de 45 dias corridos a partir da aprovação. São 4 semanas de trabalho e 15 dias de margem de segurança para cumprir o prazo.</p>
+    <div class="crono reveal">
+      <div class="crono-semanas"><span>Semana 1</span><span>Semana 2</span><span>Semana 3</span><span>Semana 4</span></div>
+      <div class="crono-linha">
+        <div class="crono-rotulo">Reconhecimento<small>Semana 1</small></div>
+        <div class="crono-trilho"><div class="crono-barra b1"></div></div>
+      </div>
+      <div class="crono-linha">
+        <div class="crono-rotulo">Desenvolvimento<small>Semana 2 e metade da 3</small></div>
+        <div class="crono-trilho"><div class="crono-barra b2"></div></div>
+      </div>
+      <div class="crono-linha">
+        <div class="crono-rotulo">Testes, validação e entrega<small>Metade da 3 e semana 4</small></div>
+        <div class="crono-trilho"><div class="crono-barra b3"></div></div>
+      </div>
+    </div>
+    <div class="crono-fases">
+      <div class="crono-fase reveal">
+        <span class="quando">Semana 1</span>
+        <h4>Reconhecimento</h4>
+        <p>Recebimento dos acessos e estudo do sistema atual da Lage, do banco de dados e do ambiente, para que nada do que já funciona hoje seja alterado.</p>
+      </div>
+      <div class="crono-fase f2 reveal rd1">
+        <span class="quando">Semana 2 e metade da 3</span>
+        <h4>Desenvolvimento</h4>
+        <p>Construção do módulo dentro do sistema: credenciais das empresas, leitura do Omie, de-para de contas, geração do arquivo e tela das empresas.</p>
+      </div>
+      <div class="crono-fase f3 reveal rd2">
+        <span class="quando">Metade da 3 e semana 4</span>
+        <h4>Testes, validação e entrega</h4>
+        <p>Testes com empresas reais, importação de teste no Domínio, ajustes finais, treinamento da equipe e entrega.</p>
+      </div>
+    </div>
+    <div class="crono-prazo reveal">
+      <strong>45 dias corridos</strong>
+      <span>4 semanas de trabalho e 15 dias de margem de segurança, para garantir a entrega dentro do prazo.</span>
     </div>
   </div>
 </section>
@@ -314,9 +581,8 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
     <p class="secao-intro reveal rd2">Pontos que ficam fora do valor desta proposta.</p>
     <div class="fora">
       <div class="fora-item reveal"><div class="fora-dot"></div><div><b>Chave do Omie de cada empresa</b><span>Gerada pela Lage no Omie de cada cliente e cadastrada no sistema.</span></div></div>
-      <div class="fora-item reveal"><div class="fora-dot"></div><div><b>Servidor e banco de dados</b><span>Os mesmos do sistema atual da Lage.</span></div></div>
-      <div class="fora-item reveal rd1"><div class="fora-dot"></div><div><b>Ajustes depois da garantia</b><span>Mudanças do Omie ou do Domínio após os 45 dias, orçadas à parte.</span></div></div>
-      <div class="fora-item reveal rd1"><div class="fora-dot"></div><div><b>Importação e declarações</b><span>A importação no Domínio e as declarações continuam com o escritório.</span></div></div>
+      <div class="fora-item reveal rd1"><div class="fora-dot"></div><div><b>Servidor e banco de dados</b><span>Os mesmos do sistema atual da Lage.</span></div></div>
+      <div class="fora-item reveal"><div class="fora-dot"></div><div><b>Importação no Domínio</b><span>Os arquivos gerados pelo módulo são importados no Domínio pela equipe da Lage.</span></div></div>
     </div>
   </div>
 </section>
@@ -355,6 +621,32 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible')}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* PRÉVIA DA TELA DO MÓDULO */
+(function(){
+  const palco=document.getElementById('tl-palco'),canvas=document.getElementById('tl-canvas');
+  if(!palco||!canvas)return;
+  const ajustar=()=>{canvas.style.transform='scale('+(palco.clientWidth/1000)+')'};
+  ajustar(); new ResizeObserver(ajustar).observe(palco);
+  const pilulas=[...document.querySelectorAll('#tl-tabs .tl-tab')];
+  const abas=[...document.querySelectorAll('#tl-abas .ap-aba')];
+  const telas=[...canvas.querySelectorAll('.ap-tela')];
+  const legenda=document.getElementById('tl-legenda');
+  const textos=[
+    ['Empresas do mês','Todas as empresas da Lage numa tela, com a situação do arquivo de cada mês: gerado, aguardando ou com algo a revisar.'],
+    ['Credenciais do Omie','A chave do Omie de cada empresa é cadastrada uma vez e fica guardada em cofre. O de-para de contas é aprendido com um arquivo antigo.'],
+    ['Gerar arquivo','O arquivo sai automaticamente na data combinada ou quando o analista marca o mês como fechado, pronto para importar no Domínio.']
+  ];
+  function ir(i){
+    pilulas.forEach((p,k)=>p.classList.toggle('on',k===i));
+    abas.forEach((a,k)=>a.classList.toggle('on',k===i));
+    telas.forEach((t,k)=>t.classList.toggle('on',k===i));
+    legenda.innerHTML='<b>'+textos[i][0]+'</b>'+textos[i][1];
+  }
+  pilulas.forEach((p,k)=>p.addEventListener('click',()=>ir(k)));
+  abas.forEach((a,k)=>a.addEventListener('click',()=>ir(k)));
+  ir(0);
+})();
 </script>
 </body>
 </html>
