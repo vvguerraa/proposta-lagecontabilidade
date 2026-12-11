@@ -92,7 +92,8 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
 
 /* INVESTIMENTO */
 .invest-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2vw,18px)}
-@media(max-width:620px){.invest-grid{grid-template-columns:1fr}}
+.invest-grid.com-garantia{grid-template-columns:1.5fr 1fr;max-width:960px;align-items:start}
+@media(max-width:720px){.invest-grid,.invest-grid.com-garantia{grid-template-columns:1fr}}
 .invest-card{border-radius:14px;padding:clamp(28px,4vw,44px);position:relative;overflow:hidden}
 .invest-card.main{background:var(--blue);border:1px solid rgba(27,92,255,0.5);box-shadow:0 8px 16px rgba(0,0,10,0.4),0 28px 56px -8px rgba(0,20,80,0.5)}
 .invest-card.main::before{content:'';position:absolute;top:-40%;right:-20%;width:80%;height:80%;background:radial-gradient(circle,rgba(255,255,255,0.12) 0%,transparent 65%);pointer-events:none}
@@ -178,7 +179,7 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
 .tl-barra span{margin-left:10px;font-size:11px;color:var(--text);background:rgba(255,255,255,0.05);padding:3px 12px;border-radius:6px}
 .tl-palco{position:relative;width:100%;aspect-ratio:1000/600;overflow:hidden;border-radius:9px}
 .tl-canvas{position:absolute;top:0;left:0;width:1000px;height:600px;transform-origin:0 0;display:flex;background:#F4F5F7;color:#1C1F24;font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;line-height:1.45}
-.tl-legenda{margin-top:14px;font-size:13px;color:var(--text);line-height:1.7;min-height:44px}
+.tl-legenda{margin-top:14px;font-size:13px;color:var(--text);line-height:1.7;min-height:44px;margin-bottom:clamp(28px,4vw,44px)}
 .tl-legenda b{color:var(--white);font-weight:700;margin-right:6px}
 .tl-nota{font-size:11.5px;color:var(--text);opacity:.8;margin-top:4px;margin-bottom:clamp(28px,4vw,44px)}
 /* app */
@@ -286,7 +287,7 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
         <div class="road-num">2</div>
         <span class="road-tag">Uma vez</span>
         <h4>Aprende as contas</h4>
-        <p>Com um arquivo antigo da empresa, o módulo descobre a conta do Domínio de cada categoria, banco e imposto.</p>
+        <p>Com um arquivo que o Omie já gerou para a empresa, o módulo descobre a conta do Domínio de cada categoria, banco e imposto.</p>
       </div>
       <div class="road-card atual reveal rd2">
         <div class="road-num">3</div>
@@ -449,7 +450,6 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
       </div>
     </div>
     <p class="tl-legenda" id="tl-legenda"></p>
-    <p class="tl-nota">Tela ilustrativa, com dados fictícios. O visual final segue o padrão do sistema da Lage.</p>
 
     <div class="pdv-grid">
       <div class="pdv-card reveal">
@@ -470,7 +470,7 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
       <div class="pdv-card reveal">
         <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></div>
         <h4>De-para de contas</h4>
-        <p>Aprendido com um arquivo antigo de cada empresa e ajustável à mão. O que o analista ajusta nunca é trocado.</p>
+        <p>A ligação entre as categorias e bancos do Omie e as contas do Domínio, aprendida com um arquivo que o Omie já gerou para a empresa. O analista pode ajustar à mão.</p>
       </div>
       <div class="pdv-card reveal rd1">
         <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
@@ -479,8 +479,8 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
       </div>
       <div class="pdv-card reveal rd2">
         <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-        <h4>Conferência com o Omie</h4>
-        <p>Quando houver o arquivo gerado pelo Omie, o módulo compara linha a linha e aponta o que diverge.</p>
+        <h4>Conferência na implantação</h4>
+        <p>Nos primeiros meses, o arquivo do módulo é comparado linha a linha com o gerado à mão no Omie, para confirmar que estão iguais.</p>
       </div>
       <div class="pdv-card reveal">
         <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></div>
@@ -522,7 +522,7 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
     <div class="limites">
       <div class="limites-titulo reveal">Limite conferido na API do Omie</div>
       <div class="fora" style="grid-template-columns:1fr;max-width:620px">
-        <div class="fora-item reveal"><div class="fora-dot ambar"></div><div><b>O arquivo do Domínio não sai pela API</b><span>O Omie só informa que o arquivo está pronto, sem link nem conteúdo.</span></div></div>
+        <div class="fora-item reveal"><div class="fora-dot ambar"></div><div><b>O arquivo do Domínio não sai pela API</b><span>O Omie só informa que o arquivo está pronto, sem link nem conteúdo. Por isso o módulo terá um gerador próprio, que monta o arquivo com as informações do mês lidas no Omie.</span></div></div>
       </div>
     </div>
   </div>
@@ -566,10 +566,6 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
         <p>Testes com empresas reais, importação de teste no Domínio, ajustes finais, treinamento da equipe e entrega.</p>
       </div>
     </div>
-    <div class="crono-prazo reveal">
-      <strong>45 dias corridos</strong>
-      <span>4 semanas de trabalho e 15 dias de margem de segurança, para garantir a entrega dentro do prazo.</span>
-    </div>
   </div>
 </section>
 
@@ -582,7 +578,7 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
     <div class="fora">
       <div class="fora-item reveal"><div class="fora-dot"></div><div><b>Chave do Omie de cada empresa</b><span>Gerada pela Lage no Omie de cada cliente e cadastrada no sistema.</span></div></div>
       <div class="fora-item reveal rd1"><div class="fora-dot"></div><div><b>Servidor e banco de dados</b><span>Os mesmos do sistema atual da Lage.</span></div></div>
-      <div class="fora-item reveal"><div class="fora-dot"></div><div><b>Importação no Domínio</b><span>Os arquivos gerados pelo módulo são importados no Domínio pela equipe da Lage.</span></div></div>
+      <div class="fora-item reveal"><div class="fora-dot"></div><div><b>Importação no Domínio</b><span>Os arquivos gerados pelo módulo são importados no Domínio pela equipe da Lage ou por um robô de RPA.</span></div></div>
     </div>
   </div>
 </section>
@@ -593,7 +589,7 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
     <div class="eyebrow reveal">Investimento</div>
     <h2 class="secao-titulo reveal rd1">Módulo completo, <em class="verde">valor fechado.</em></h2>
     <p class="secao-intro reveal rd2">Implementação completa do módulo no sistema da Lage.</p>
-    <div class="invest-grid" style="grid-template-columns:1fr;max-width:620px">
+    <div class="invest-grid com-garantia">
       <div class="invest-card main reveal">
         <span class="invest-label">Implementação · Módulo Omie → Domínio</span>
         <div class="invest-valor">R$ 6.880<sup>,98</sup></div>
@@ -603,9 +599,14 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
           <li>Arquivo do Domínio montado a partir do Omie</li>
           <li>De-para de contas aprendido e ajustável</li>
           <li>Tela das empresas e gatilho do mês</li>
-          <li>Conferência com o arquivo do Omie e teste de importação</li>
-          <li>Treinamento da equipe e garantia de 45 dias</li>
+          <li>Conferência na implantação e teste de importação</li>
+          <li>Treinamento da equipe</li>
         </ul>
+      </div>
+      <div class="invest-card alt reveal rd1">
+        <span class="invest-label">Garantia</span>
+        <div class="invest-valor">45<sup> dias</sup></div>
+        <p class="invest-desc">Correções e ajustes de leiaute incluídos nos 45 dias depois da entrega.</p>
       </div>
     </div>
   </div>
@@ -634,7 +635,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   const legenda=document.getElementById('tl-legenda');
   const textos=[
     ['Empresas do mês','Todas as empresas da Lage numa tela, com a situação do arquivo de cada mês: gerado, aguardando ou com algo a revisar.'],
-    ['Credenciais do Omie','A chave do Omie de cada empresa é cadastrada uma vez e fica guardada em cofre. O de-para de contas é aprendido com um arquivo antigo.'],
+    ['Credenciais do Omie','A chave do Omie de cada empresa é cadastrada uma vez e fica guardada em cofre. O de-para de contas é aprendido com um arquivo que o Omie já gerou para a empresa.'],
     ['Gerar arquivo','O arquivo sai automaticamente na data combinada ou quando o analista marca o mês como fechado, pronto para importar no Domínio.']
   ];
   function ir(i){
