@@ -179,7 +179,7 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
 .tl-barra span{margin-left:10px;font-size:11px;color:var(--text);background:rgba(255,255,255,0.05);padding:3px 12px;border-radius:6px}
 .tl-palco{position:relative;width:100%;aspect-ratio:1000/600;overflow:hidden;border-radius:9px}
 .tl-canvas{position:absolute;top:0;left:0;width:1000px;height:600px;transform-origin:0 0;display:flex;background:#F4F5F7;color:#1C1F24;font-family:'Plus Jakarta Sans',sans-serif;font-size:12px;line-height:1.45}
-.tl-legenda{margin-top:14px;font-size:13px;color:var(--text);line-height:1.7;min-height:44px;margin-bottom:clamp(28px,4vw,44px)}
+.tl-legenda{margin-top:14px;font-size:13px;color:var(--text);line-height:1.7;min-height:44px}
 .tl-legenda b{color:var(--white);font-weight:700;margin-right:6px}
 .tl-nota{font-size:11.5px;color:var(--text);opacity:.8;margin-top:4px;margin-bottom:clamp(28px,4vw,44px)}
 /* app */
@@ -337,7 +337,55 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
     <div class="eyebrow reveal">O que está incluso</div>
     <h2 class="secao-titulo reveal rd1">Um módulo novo <em class="verde">no sistema da Lage.</em></h2>
     <p class="secao-intro reveal rd2">Tudo dentro do sistema que a equipe já usa, pensado para centenas de empresas no Omie.</p>
-    <div class="tl-tabs reveal" id="tl-tabs">
+
+    <div class="pdv-grid">
+      <div class="pdv-card reveal">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+        <h4>Tela das empresas</h4>
+        <p>Todas as empresas numa tela, com a situação de cada mês: gerado, pendente ou com aviso.</p>
+      </div>
+      <div class="pdv-card reveal rd1">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+        <h4>Cadastro com chave segura</h4>
+        <p>A chave do Omie de cada empresa fica guardada em cofre, sem aparecer na tela nem circular por e-mail.</p>
+      </div>
+      <div class="pdv-card reveal rd2">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
+        <h4>Arquivo no leiaute do Domínio</h4>
+        <p>Provisões, impostos retidos, pagamentos, recebimentos, descontos, tarifas e transferências.</p>
+      </div>
+      <div class="pdv-card reveal">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></div>
+        <h4>De-para de contas</h4>
+        <p>A ligação entre as categorias e bancos do Omie e as contas do Domínio, aprendida com um arquivo que o Omie já gerou para a empresa. O analista pode ajustar à mão.</p>
+      </div>
+      <div class="pdv-card reveal rd1">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+        <h4>Gatilho do mês</h4>
+        <p>Geração numa data fixa para todas as empresas ou pelo botão "mês fechado", empresa por empresa.</p>
+      </div>
+      <div class="pdv-card reveal rd2">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h4>Conferência na implantação</h4>
+        <p>Nos primeiros meses, o arquivo do módulo é comparado linha a linha com o gerado à mão no Omie, para confirmar que estão iguais.</p>
+      </div>
+      <div class="pdv-card reveal">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></div>
+        <h4>Teste de importação</h4>
+        <p>Importação do arquivo gerado numa empresa de teste no Domínio antes de ir para a rotina.</p>
+      </div>
+      <div class="pdv-card reveal rd1">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14c2 .6 3.5 2.6 3.5 6"/></svg></div>
+        <h4>Treinamento da equipe</h4>
+        <p>Como cadastrar empresas, conferir o de-para e baixar os arquivos do mês.</p>
+      </div>
+      <div class="pdv-card reveal rd2">
+        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h4>Garantia de 45 dias</h4>
+        <p>Correções e ajustes de leiaute incluídos nos 45 dias depois da entrega.</p>
+      </div>
+    </div>
+    <div class="tl-tabs reveal" id="tl-tabs" style="margin-top:clamp(32px,5vw,52px)">
       <button class="tl-tab on" type="button"><i>1</i>Empresas do mês</button>
       <button class="tl-tab" type="button"><i>2</i>Credenciais do Omie</button>
       <button class="tl-tab" type="button"><i>3</i>Gerar arquivo</button>
@@ -450,54 +498,6 @@ em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:40
       </div>
     </div>
     <p class="tl-legenda" id="tl-legenda"></p>
-
-    <div class="pdv-grid">
-      <div class="pdv-card reveal">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-        <h4>Tela das empresas</h4>
-        <p>Todas as empresas numa tela, com a situação de cada mês: gerado, pendente ou com aviso.</p>
-      </div>
-      <div class="pdv-card reveal rd1">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-        <h4>Cadastro com chave segura</h4>
-        <p>A chave do Omie de cada empresa fica guardada em cofre, sem aparecer na tela nem circular por e-mail.</p>
-      </div>
-      <div class="pdv-card reveal rd2">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div>
-        <h4>Arquivo no leiaute do Domínio</h4>
-        <p>Provisões, impostos retidos, pagamentos, recebimentos, descontos, tarifas e transferências.</p>
-      </div>
-      <div class="pdv-card reveal">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></div>
-        <h4>De-para de contas</h4>
-        <p>A ligação entre as categorias e bancos do Omie e as contas do Domínio, aprendida com um arquivo que o Omie já gerou para a empresa. O analista pode ajustar à mão.</p>
-      </div>
-      <div class="pdv-card reveal rd1">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-        <h4>Gatilho do mês</h4>
-        <p>Geração numa data fixa para todas as empresas ou pelo botão "mês fechado", empresa por empresa.</p>
-      </div>
-      <div class="pdv-card reveal rd2">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-        <h4>Conferência na implantação</h4>
-        <p>Nos primeiros meses, o arquivo do módulo é comparado linha a linha com o gerado à mão no Omie, para confirmar que estão iguais.</p>
-      </div>
-      <div class="pdv-card reveal">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></div>
-        <h4>Teste de importação</h4>
-        <p>Importação do arquivo gerado numa empresa de teste no Domínio antes de ir para a rotina.</p>
-      </div>
-      <div class="pdv-card reveal rd1">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7"/><path d="M18 14c2 .6 3.5 2.6 3.5 6"/></svg></div>
-        <h4>Treinamento da equipe</h4>
-        <p>Como cadastrar empresas, conferir o de-para e baixar os arquivos do mês.</p>
-      </div>
-      <div class="pdv-card reveal rd2">
-        <div class="pdv-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-        <h4>Garantia de 45 dias</h4>
-        <p>Correções e ajustes de leiaute incluídos nos 45 dias depois da entrega.</p>
-      </div>
-    </div>
   </div>
 </section>
 
